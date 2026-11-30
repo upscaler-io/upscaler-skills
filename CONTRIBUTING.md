@@ -6,7 +6,7 @@ Thanks for your interest in extending the Upscaler Skills library. This guide co
 
 - Open a [new-skill issue](.github/ISSUE_TEMPLATE/new_skill.yml) describing the skill. This lets maintainers weigh in on scope and avoid duplication.
 - Small fixes (typos, clearer triggers, corrected examples) can skip the issue step and go straight to a PR.
-- **Check the skill is in scope.** This repo holds Q&A, asset authoring, register entries, and record completion. Evidence assembly, design-doc gap review, framework setup, management review, and status reporting are deliberately out of scope.
+- **Check the skill is in scope.** This repo holds Q&A, asset authoring, register entries, and record drafting (a human completes each task). Evidence assembly, design-doc gap review, framework setup, management review, and status reporting are deliberately out of scope.
 
 ## Skill structure
 
