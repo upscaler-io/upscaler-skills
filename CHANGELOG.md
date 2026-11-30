@@ -7,6 +7,11 @@ All notable changes to this project are documented here. The format follows [Kee
 ### Changed
 
 - **README install steps use the plugin marketplace for Claude and ChatGPT.** ChatGPT now has a recommended route: a workspace admin imports `https://github.com/upscaler-io/upscaler-skills` as a plugin marketplace. Uploading the per-skill zips becomes the fallback. The supported-agents table and the Claude app steps name the marketplace URL.
+- **README prose is plainer.** Headings use sentence case, long sentences are split, menu paths use words instead of arrows, and the text has no dashes. Commands, URLs and UI labels do not change.
+
+### Fixed
+
+- **The README, `AGENTS.md` and `CONTRIBUTING.md` still said `upscaler-run-record` completes tasks.** 1.1.0 removed that claim from the manifests and `llms.txt` but missed these three files. They now say that the agent saves drafts only, and that a human reviews and completes each task in the app.
 
 ## [1.2.1] - 2026-11-11
 
