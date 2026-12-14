@@ -4,6 +4,10 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+### Added
+
+- **Rename an asset.** `references/upscaler-access.md`, `upscaler-run-record` and `upscaler-write-entry` name `upscaler asset rename --asset-id <id> --title "<title>"` and the `upscaler_manage_asset` operation `rename` for a record, entry, course record or definition. `entry update` refuses a `title`. A rename applies at once and sets a Manual title. Needs the up-ai release with `rename` and the matching CLI release.
+
 ### Changed
 
 - **README install steps use the plugin marketplace for Claude and ChatGPT.** ChatGPT now has a recommended route: a workspace admin imports `https://github.com/upscaler-io/upscaler-skills` as a plugin marketplace. Uploading the per-skill zips becomes the fallback. The supported-agents table and the Claude app steps name the marketplace URL.

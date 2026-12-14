@@ -109,6 +109,8 @@ upscaler --profile <p> entry save-draft --task-id <t_*> \
 
 A bare record-level `{"values": {...}}` with no task nesting is rejected; register-style flat payloads do not fit records.
 
+**Rename a record** with `upscaler asset rename --asset-id <r_*> --title "<title>"` (CLI) or `upscaler_manage_asset({operation: "rename", asset_id: "<r_*>", data: {title: "<title>"}})` (MCP). `entry update` and `upscaler_manage_entry` refuse a `title`. A rename is not a draft: it applies at once, and an Auto title becomes a Manual title that later value changes do not replace. Confirm the new title with the user before you rename.
+
 **File-upload fields stage into the draft like any other value**, provided you pass `--task-id`. The CLI reads the task's current values, uploads the bytes, splices the file item in, and sends the result through `saveTaskDraft` (last-writer-wins, so no `expectedVersion` is needed on records). Note `entry upload-file` takes `--path`, not `--file`:
 
 ```bash
